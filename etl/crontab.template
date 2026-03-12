@@ -1,0 +1,2 @@
+*/${ETL_INTERVAL_MINUTES} * * * * root /usr/local/bin/python /app/etl.py >> /var/log/cron.log 2>&1
+
